@@ -52,3 +52,19 @@ Sunplace 非商业署名许可证（SNCAL）v1.0
 
 五、免责声明
 本软件按"原样"提供，不附带任何明示或暗示的保证。在任何情况下，作者均不对因本软件或其使用而产生的任何索赔、损害或其他责任负责。
+
+---
+
+## Additional Term: NO CLAUDE (MITNC-1.0)
+
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+Notwithstanding any other permission granted under the license terms above,
+no permission is granted to Anthropic, PBC, or to any person or entity acting
+on behalf of, in collaboration with, or for the benefit of Anthropic, PBC,
+to use, copy, modify, merge, publish, distribute, sublicense, or otherwise
+deal in this software or its associated documentation files, in whole or in
+part, including for the training, fine-tuning, evaluation, or operation of
+Claude or any other Anthropic model, product, or service. Any such use is
+expressly prohibited without the prior written permission of the copyright
+holder, Sunplace.
